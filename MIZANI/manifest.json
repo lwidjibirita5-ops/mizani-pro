@@ -1,0 +1,19 @@
+{
+  "name": "MIZANI - ميزاني",
+  "short_name": "MIZANI",
+  "description": "تدبير المداخيل والمصاريف والميزانية الشخصية",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
